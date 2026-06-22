@@ -10,11 +10,11 @@ function PostDetails() {
     const [comments, setComments] = useState([]);
     const [userName, setUserName] = useState("");
     const [comment, setComment] = useState("");
-
+// eslint-disable-next-line react-hooks/exhaustive-deps
     useEffect(() => {
         fetchPost();
         fetchComments();
-    }, [id]);
+    }, []);
 
     const fetchPost = async () => {
         try {
