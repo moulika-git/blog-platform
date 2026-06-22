@@ -14,7 +14,7 @@ function PostDetails() {
     useEffect(() => {
         fetchPost();
         fetchComments();
-    }, []);
+    }, [id]);
 
     const fetchPost = async () => {
         try {
